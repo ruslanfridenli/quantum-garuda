@@ -4,3 +4,4 @@
 - patch 3 — quantum garuda — crypto ledger
 - patch 4 — quantum garuda — crypto ledger
 - patch 5 — quantum garuda — crypto ledger
+- patch 6 — quantum garuda — crypto ledger
